@@ -10,3 +10,5 @@ A modern, easy-to-use Python wrapper for the Politics & War GraphQL API. Pnwpyx 
 [Contributing](https://github.com/midnightsniper/pnwpyx/wiki/Contributing)
 
 [Installation](https://github.com/midnightsniper/pnwpyx/wiki/Installation)
+
+[Support](https://github.com/midnightsniper/pnwpyx/wiki/Support)
