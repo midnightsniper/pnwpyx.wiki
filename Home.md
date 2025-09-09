@@ -5,5 +5,5 @@ A modern, easy-to-use Python wrapper for the Politics & War GraphQL API. Pnwpyx 
 
 
 ## Table of Contents
-
+[[API Reference]](https://github.com/midnightsniper/pnwpyx/wiki/API-Reference)
 
